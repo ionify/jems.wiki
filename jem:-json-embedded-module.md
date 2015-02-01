@@ -1,4 +1,4 @@
-### _about_
+#### _about_
 
 __jem__ is a [JavaScript Module Pattern](http://www.addyosmani.com/resources/essentialjsdesignpatterns/book/#modulepatternjavascript) that enables immediate-invocation and observation of [JSON](http://json.org/) and [JavaScript Object Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Values,_variables,_and_literals#Object_literals). It is compatible with all [past](http://www.ecma-international.org/publications/standards/Ecma-262-arch.htm) and [present](http://www.ecma-international.org/publications/standards/Ecma-262.htm) versions of the [ECMAScript](http://en.wikipedia.org/wiki/ECMAScript) specification and all [JavaScript engines](http://en.wikipedia.org/wiki/JavaScript_engine) implementing those specifications.
 
@@ -10,6 +10,6 @@ Implementing the __jem__ pattern enables
 * and much more...
 
 
-### _implementations_
+#### _implementations_
 
 * [jsonXD: json-extended dataflow](http://code.jsonxd.net/)
